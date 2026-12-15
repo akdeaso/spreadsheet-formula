@@ -23,8 +23,8 @@ A-2  20   24   20%
 A-5  #N/A 7    NEW
 A-6  12   9    -25%
 Unchanged A-1/A-3 vanish; removed A-4 is not listed.
-Use it when a supplier sends a new price list: one paste replaces a VLOOKUP dragged down thousands of rows + manual filtering, before repricing.
-Errors: text vs number SKU (00123 vs 123) never matches - format both alike. Duplicate old SKU: XLOOKUP takes the first price. Old price 0/text: #DIV/0!/#VALUE! in Change. Blank rows in range spill blanks - trim to data. #CALC! = nothing changed."""
+Use it when a supplier sends a new price list: one paste replaces a VLOOKUP dragged down thousands of rows + manual filtering.
+Errors: text vs number SKU (00123 vs 123) never matches - format both alike. Duplicate old SKU: first price wins. Old price 0/text: #DIV/0!/#VALUE! in Change. #SPILL!: clear cells right/below G2. Semicolon-locale Excel: swap , for ;. #CALC! = nothing changed."""
 
 
 def simulate():
